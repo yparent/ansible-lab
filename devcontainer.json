@@ -1,0 +1,14 @@
+{
+  "name": "Ansible Lab - Sparks Formation",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12",
+  "postCreateCommand": "pip3 install ansible ansible-lint yamllint sshpass",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "redhat.ansible",
+        "redhat.vscode-yaml",
+        "ms-vscode.vscode-node-azure-pack"
+      ]
+    }
+  }
+}
